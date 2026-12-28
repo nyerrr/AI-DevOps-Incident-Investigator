@@ -1,0 +1,8 @@
+2026-12-29 01:55:54 INFO Application started
+2026-12-29 01:55:54 INFO User logged in successfully
+2026-12-29 01:55:54 INFO Request processed successfully
+2026-12-29 01:55:54 INFO Health check passed
+2026-12-29 01:55:54 ERROR Database connection refused
+2026-12-29 01:55:54 ERROR Authentication failed: invalid credentials
+2026-12-29 01:55:54 ERROR Upstream service request timed out
+2026-12-29 01:55:54 CRITICAL Out of memory: memory allocation failed
